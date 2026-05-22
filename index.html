@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acewands Rewards Microsite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <img src="email%20signature%20size.png" alt="Acewands logo" class="site-logo" />
+        <div>
+          <div class="brandmark">Acewands Rewards</div>
+          <div class="domain">www.acewandsrewards.com</div>
+        </div>
+      </div>
+      <div class="status">Redemption Model</div>
+    </header>
+
+    <main class="layout">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <div class="eyebrow">Multi-brand Microsite</div>
+          <h1>Acewands Pvt. Ltd.</h1>
+          <p>Create a seamless rewards redemption flow across brands with step-by-step guidance.</p>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-title">Homepage / Landing Page</div>
+          <p>Welcome users with a clean landing experience and begin the redemption journey with one simple code.</p>
+        </div>
+      </section>
+
+      <div class="progress-bar">
+        <div class="progress-item active">Landing</div>
+        <div class="progress-item">Code</div>
+        <div class="progress-item">Brand</div>
+        <div class="progress-item">Details</div>
+        <div class="progress-item">Voucher</div>
+      </div>
+
+      <section class="step-screen" data-step="1">
+        <div class="step-header">
+          <div class="step-label">Step 1</div>
+          <h2>Enter the Acewands Code</h2>
+          <p>Start the redemption process by entering your unique rewards code.</p>
+        </div>
+        <div class="card form-card">
+          <label for="codeInput">Acewands Code</label>
+          <input id="codeInput" type="text" placeholder="Enter your code here" />
+          <p class="hint">Example: CRE2026-REWARDS</p>
+          <div class="actions">
+            <button class="button button-primary" id="nextToBrand">Continue</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="step-screen hidden" data-step="2">
+        <div class="step-header">
+          <div class="step-label">Step 2</div>
+          <h2>Select the Brand</h2>
+          <p>Choose the brand you want to redeem your reward with.</p>
+        </div>
+        <div class="brand-grid">
+          <button class="brand-card" data-brand="Aurora">
+            <span>Aurora</span>
+            <small>Beauty & wellness offers</small>
+          </button>
+          <button class="brand-card" data-brand="Lumos">
+            <span>Lumos</span>
+            <small>Luxury lifestyle rewards</small>
+          </button>
+          <button class="brand-card" data-brand="Nova">
+            <span>Nova</span>
+            <small>Everyday essentials</small>
+          </button>
+        </div>
+        <div class="actions actions-split">
+          <button class="button button-secondary" id="backToCode">Back</button>
+          <button class="button button-primary" id="nextToDetails" disabled>Next</button>
+        </div>
+      </section>
+
+      <section class="step-screen hidden" data-step="3">
+        <div class="step-header">
+          <div class="step-label">Step 3</div>
+          <h2>Enter Personal Details</h2>
+          <p>Provide the information required to complete your reward redemption.</p>
+        </div>
+        <div class="card form-card">
+          <label for="nameInput">Full Name</label>
+          <input id="nameInput" type="text" placeholder="Your name" />
+          <label for="emailInput">Email Address</label>
+          <input id="emailInput" type="email" placeholder="you@example.com" />
+          <label for="phoneInput">Mobile Number</label>
+          <input id="phoneInput" type="tel" placeholder="+91 98765 43210" />
+          <label for="cityInput">City</label>
+          <input id="cityInput" type="text" placeholder="Your city" />
+          <div class="actions actions-split">
+            <button class="button button-secondary" id="backToBrand">Back</button>
+            <button class="button button-primary" id="nextToVoucher">Review Voucher</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="step-screen hidden" data-step="4">
+        <div class="step-header">
+          <div class="step-label">Step 4</div>
+          <h2>Get Voucher Details</h2>
+          <p>Confirm your selected brand and reward details before finishing the redemption.</p>
+        </div>
+        <div class="card voucher-card">
+          <div class="voucher-summary">
+            <div>
+              <span>Selected Brand</span>
+              <strong id="selectedBrand">Aurora</strong>
+            </div>
+            <div>
+              <span>Redeem Code</span>
+              <strong id="displayCode">CRE2026-REWARDS</strong>
+            </div>
+            <div>
+              <span>Customer Name</span>
+              <strong id="displayName">Jane Doe</strong>
+            </div>
+            <div>
+              <span>Voucher Value</span>
+              <strong>₹500 Off</strong>
+            </div>
+          </div>
+          <p class="voucher-note">Your voucher is ready to be redeemed. Save this code and share it at the partner brand checkout.</p>
+          <div class="actions actions-split">
+            <button class="button button-secondary" id="backToDetails">Back</button>
+            <button class="button button-primary" id="finishButton">Finish</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="thank-you-screen hidden" data-step="5">
+        <div class="thank-you-card">
+          <img src="email%20signature%20size.png" alt="Acewands logo" class="site-logo thank-logo" />
+          <h2>Thank you!</h2>
+          <p>Your reward redemption request is ready. Show this page or voucher code at the brand partner to complete your redemption.</p>
+          <div class="actions">
+            <button class="button button-primary" id="restartButton">Start Over</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

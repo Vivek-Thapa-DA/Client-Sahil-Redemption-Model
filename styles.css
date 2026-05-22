@@ -1,0 +1,364 @@
+:root {
+  color-scheme: dark;
+  color: #111827;
+  background: #f4f6fb;
+  font-family: 'Inter', sans-serif;
+  --surface: #ffffff;
+  --surface-strong: #eef2ff;
+  --primary: #4f46e5;
+  --primary-soft: #eef2ff;
+  --border: #d1d5db;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eff2ff 0%, #ffffff 50%);
+}
+
+button, input {
+  font: inherit;
+}
+
+.page-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  padding: 18px 24px;
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(148,163,184,0.25);
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
+
+.thank-logo {
+  height: 56px;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.brandmark {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.domain {
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.status {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.layout {
+  padding-top: 28px;
+  display: grid;
+  gap: 24px;
+}
+
+.hero-card {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  align-items: stretch;
+}
+
+.hero-copy {
+  padding: 32px;
+  background: var(--surface);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.hero-copy h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+  line-height: 1.05;
+}
+
+.hero-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.hero-panel {
+  padding: 28px;
+  background: var(--surface-strong);
+  border-radius: 24px;
+  border: 1px solid rgba(79,70,229,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.panel-title {
+  margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.progress-bar {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.progress-item {
+  flex: 1;
+  min-width: 120px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  background: #fff;
+  color: var(--text-secondary);
+  text-align: center;
+  font-weight: 600;
+}
+
+.progress-item.active {
+  background: var(--primary);
+  color: white;
+  border-color: rgba(79,70,229,0.2);
+}
+
+.step-screen {
+  display: grid;
+  gap: 24px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.step-header {
+  display: grid;
+  gap: 10px;
+}
+
+.step-label {
+  text-transform: uppercase;
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.step-header h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2vw, 2rem);
+}
+
+.step-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  max-width: 680px;
+}
+
+.card {
+  padding: 28px;
+  background: var(--surface);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(148,163,184,0.15);
+}
+
+.form-card label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 16px 18px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: #f9fafb;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.form-card input:focus {
+  outline: none;
+  border-color: rgba(79,70,229,0.5);
+  box-shadow: 0 0 0 4px rgba(79,70,229,0.08);
+}
+
+.hint {
+  margin: 10px 0 0;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.actions-split {
+  justify-content: space-between;
+}
+
+.button {
+  border: none;
+  cursor: pointer;
+  border-radius: 14px;
+  padding: 16px 24px;
+  font-weight: 700;
+}
+
+.button-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.button-secondary {
+  background: #f3f4f6;
+  color: var(--text-primary);
+}
+
+.brand-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.brand-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 24px;
+  text-align: left;
+  display: grid;
+  gap: 10px;
+  cursor: pointer;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.brand-card:hover,
+.brand-card.selected {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.brand-card span {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.brand-card small {
+  color: var(--text-secondary);
+}
+
+.voucher-card {
+  display: grid;
+  gap: 20px;
+}
+
+.voucher-summary {
+  display: grid;
+  gap: 16px;
+}
+
+.voucher-summary div {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #f8fafc;
+}
+
+.voucher-summary strong {
+  color: var(--text-primary);
+}
+
+.voucher-note {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.thank-you-screen {
+  padding: 40px 24px;
+}
+
+.thank-you-card {
+  padding: 38px;
+  border-radius: 28px;
+  text-align: center;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.thank-you-card h2 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.thank-you-card p {
+  color: var(--text-secondary);
+  margin: 20px auto 0;
+  max-width: 620px;
+}
+
+@media (max-width: 840px) {
+  .hero-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar, .hero-copy, .hero-panel, .card, .thank-you-card {
+    padding: 20px;
+  }
+  .actions {
+    flex-direction: column;
+  }
+}
